@@ -22,7 +22,7 @@ jobs:
         working-directory: 'New folder'
         run: |
           npm ci
-          npx --no-install vite build --base=/REACT-PROJECT/
+          npx --no-install vite build --base=/bilingual-task-manager/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: 'New folder/dist'
